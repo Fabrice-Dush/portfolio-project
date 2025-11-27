@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <a href="#home" class="logo">DUSHIMIMANA Fabrice</a>
+        </div>
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-controls="primary-nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="hamburger"></span>
+        </button>
+        <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+          <a href="#home" class="nav-link">Home</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="home section">
+        <div class="container home-grid">
+          <div class="home-text">
+            <h1>Hi, I'm <span class="accent">DUSHIMIMANA Fabrice</span></h1>
+            <p class="title">Frontend Developer | UI Enthusiast</p>
+            <p class="bio">
+              I build accessible, responsive web experiences. I enjoy turning
+              ideas into user-friendly interfaces and clean, maintainable code.
+            </p>
+            <p><a href="#projects" class="btn">See my projects</a></p>
+          </div>
+          <div class="home-image" aria-hidden="false">
+            <img
+              src="https://images.unsplash.com/photo-1534972195531-d756b9bfa9f2?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="profile image"
+              class="header__img"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="about section">
+        <div class="container">
+          <h2>About</h2>
+          <div class="about-grid">
+            <div>
+              <h3>Background</h3>
+              <p>
+                Passionate developer with experience in building single page
+                applications, responsive websites, and interactive UI
+                components.
+              </p>
+              <h3>Education</h3>
+              <p>Software Development</p>
+            </div>
+            <div>
+              <h3>Skills</h3>
+              <div class="skill" data-skill="HTML & CSS" data-level="95">
+                <label>HTML &amp; CSS</label>
+                <div class="skill-bar" aria-hidden="true">
+                  <div class="skill-fill" style="width: 0%"></div>
+                </div>
+              </div>
+              <div class="skill" data-skill="JavaScript" data-level="85">
+                <label>JavaScript</label>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="width: 0%"></div>
+                </div>
+              </div>
+              <div class="skill" data-skill="Accessibility" data-level="75">
+                <label>Accessibility</label>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="width: 0%"></div>
+                </div>
+              </div>
+              <div class="skill" data-skill="React" data-level="60">
+                <label>React</label>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="width: 0%"></div>
+                </div>
+              </div>
+              <div class="skill" data-skill="NodeJs" data-level="70">
+                <label>NodeJs</label>
+                <div class="skill-bar">
+                  <div class="skill-fill" style="width: 0%"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="projects section">
+        <div class="container">
+          <h2>Projects</h2>
+          <div class="projects-grid">
+            <article class="project-card" tabindex="0">
+              <img src="assets/rdl.PNG" alt="Project 1 thumbnail" />
+              <div class="project-body">
+                <h3>Rwanda Driving License Web Application</h3>
+                <p>
+                  Rwanda Driving License web application to digitize exams,
+                  marks.
+                </p>
+                <div class="project-actions">
+                  <a
+                    class="btn"
+                    href="https://github.com/Fabrice-Dush/Dushimimana_Fabrice_Practical"
+                    target="_blank"
+                    >Github repo</a
+                  >
+                  <button class="btn outline view-details" data-project="1">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" tabindex="0">
+              <img src="assets/blogs.PNG" alt="Project 2 thumbnail" />
+              <div class="project-body">
+                <h3>A Fullstack blogs web application</h3>
+                <p>Short description of project two — interactive dashboard.</p>
+                <div class="project-actions">
+                  <a
+                    class="btn"
+                    href="https://github.com/Fabrice-Dush/BlogFrontend"
+                    target="_blank"
+                    >Github repo</a
+                  >
+                  <button class="btn outline view-details" data-project="2">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card" tabindex="0">
+              <img src="assets/calculator.PNG" alt="Project 3 thumbnail" />
+              <div class="project-body">
+                <h3>A JavaScript calculator for making calculations</h3>
+                <p>
+                  A JavaScript calculator to add, divide, subtract and multiply
+                </p>
+                <div class="project-actions">
+                  <a
+                    class="btn"
+                    href="https://github.com/Fabrice-Dush/Calculator"
+                    target="_blank"
+                    >Github repo</a
+                  >
+                  <button class="btn outline view-details" data-project="3">
+                    View Details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="container">
+          <h2>Contact</h2>
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input
+                id="name"
+                name="name"
+                type="text"
+                required
+                aria-required="true"
+              />
+              <small class="error" id="name-error" aria-live="polite"></small>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input
+                id="email"
+                name="email"
+                type="email"
+                required
+                aria-required="true"
+              />
+              <small class="error" id="email-error" aria-live="polite"></small>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="6"
+                maxlength="300"
+                required
+              ></textarea>
+              <div class="meta">
+                <small id="char-count">0 / 300</small>
+              </div>
+              <small
+                class="error"
+                id="message-error"
+                aria-live="polite"
+              ></small>
+            </div>
+            <div class="form-row">
+              <button type="submit" class="btn">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Project Modal -->
+    <div class="overlay hidden"></div>
+    <div id="project-modal" class="modal hidden">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+    </div>
+
+    <!-- toast -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <footer class="footer">
+      <div class="container">
+        <p class="footer__text">
+          Built with love using HTML, CSSS And JavaScript. Copyright
+          <span class="year"></span>, All rights reserved!
+        </p>
+      </div>
+    </footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>
